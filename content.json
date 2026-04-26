@@ -1,0 +1,19 @@
+{
+  "name": "Elicia's Pizza",
+  "tagline": "Your neighborhood favorite.",
+  "about": "Welcome to Elicia's Pizza. We're proud to serve Saint Louis.",
+  "services": [],
+  "phone": "+1 314-771-7777",
+  "address": "3209 Gravois Avenue, Saint Louis, MO, 63118",
+  "city": "Saint Louis",
+  "state": "MO",
+  "zip": "63118",
+  "rating": null,
+  "review_count": 0,
+  "colors": {
+    "primary": "#63c7d2",
+    "accent": "#ec24b6"
+  },
+  "recommended_domain": "eliciaspizza.us",
+  "template": "bold"
+}
